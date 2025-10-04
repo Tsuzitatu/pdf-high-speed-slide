@@ -1,0 +1,5 @@
+{
+  "name": "PDF High-Speed Slideshow",
+  "description": "An application to upload a PDF and view its pages in a continuous, high-speed slideshow. Users can control the playback speed and pause the animation.",
+  "requestFramePermissions": []
+}
